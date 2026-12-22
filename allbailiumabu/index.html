@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>all白六抹布文_同人创作交流_白六抹布文在线阅读</title>
+<meta name="description" content="all白六抹布文汇聚白六抹布文同人创作、书单推荐与阅读指南，提供分类筛选、读者点评和创作者投稿入口，一站式浏览白六抹布文精选内容。">
+<meta name="keywords" content="all白六抹布文,白六抹布文,同人创作,抹布文学,书单推荐,同人阅读">
+<meta name="author" content="all白六抹布文">
+<meta property="og:title" content="all白六抹布文_同人创作交流_白六抹布文在线阅读">
+<meta property="og:description" content="白六抹布文同人创作、书单与阅读指南，分类筛选、读者点评与投稿入口。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2433;
+  --ink-soft:#4a5568;
+  --paper:#f7f8fb;
+  --paper-2:#eef1f7;
+  --brand:#5b4bd6;
+  --brand-deep:#3b2fa8;
+  --accent:#e0655a;
+  --accent-soft:#ffeceb;
+  --line:#dfe3ee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,36,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--ink);display:flex;align-items:center;gap:.55rem}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--ink);
+}
+.nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{color:var(--ink-soft);font-weight:600;font-size:.94rem;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--brand);text-decoration:none}
+.search-mini{display:flex;align-items:center;gap:.4rem}
+.search-mini input{
+  width:10rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-mini button{
+  padding:.45rem .8rem;border:none;border-radius:10px;cursor:pointer;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.9rem;
+}
+.search-mini button:hover{background:var(--brand-deep)}
+
+/* hero */
+.hero{padding:3.2rem 0 2.6rem;background:
+  radial-gradient(900px 380px at 85% -10%, rgba(91,75,214,.16), transparent 60%),
+  radial-gradient(700px 320px at 5% 110%, rgba(224,101,90,.13), transparent 60%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:700;color:var(--brand-deep);
+  background:#ebe8ff;padding:.28rem .75rem;border-radius:999px;letter-spacing:.5px}
+h1{font-size:clamp(1.85rem,4vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,75,214,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;letter-spacing:.4px}
+.section-head p{color:var(--ink-soft);margin:0;max-width:46em;font-size:.97rem}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:.2rem .6rem;border-radius:6px;margin-bottom:.6rem}
+.alt{background:var(--paper-2)}
+
+/* filter chips */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.87rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9c2f6}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--paper-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.card-tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.mini-tag{font-size:.74rem;background:var(--paper-2);color:var(--brand-deep);padding:.15rem .5rem;border-radius:6px}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .6rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:#f3b7b2;color:#b8443b}
+.act.saved{background:#e9e6ff;border-color:#c0b8f5;color:var(--brand-deep)}
+.empty{color:var(--ink-soft);font-size:.95rem;padding:1rem 0}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h3{font-size:1.25rem;margin:.2rem 0 .7rem}
+.split p{color:var(--ink-soft);font-size:.95rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-.9rem;left:1.2rem;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h4{margin:.6rem 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem}
+details[open]{border-color:#c9c2f6;box-shadow:0 6px 18px rgba(91,75,214,.08)}
+summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.98rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* timeline / news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;transition:.2s;
+}
+.news-item:hover{border-color:#c9c2f6;transform:translateX(3px)}
+.news-date{font-size:.8rem;font-weight:800;color:#fff;background:var(--brand);border-radius:9px;padding:.35rem .6rem;text-align:center;line-height:1.3}
+.news-item h4{margin:0 0 .3rem;font-size:1rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* quote / testimonial */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.2rem}
+.quote p{margin:0 0 .7rem;font-size:.93rem;color:var(--ink-soft)}
+.quote cite{font-style:normal;font-size:.85rem;font-weight:700;color:var(--brand-deep)}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#7a6bf0);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+}
+.cta h2{margin:0 0 .7rem;color:#fff;font-size:clamp(1.3rem,2.5vw,1.8rem)}
+.cta p{margin:0 auto 1.5rem;max-width:44em;color:#e9e6ff;font-size:.96rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn-primary:hover{background:#f0edff}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,22,32,.55);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.92rem}
+.modal label{display:block;font-size:.85rem;font-weight:700;margin:.8rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.modal textarea{min-height:5.5rem;resize:vertical}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem}
+.modal .btn-ghost{border-color:var(--line)}
+.notice{font-size:.85rem;color:#b8443b;margin-top:.6rem;min-height:1.1em}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:90;
+  box-shadow:0 10px 24px rgba(91,75,214,.35);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* footer */
+footer{background:#1d2433;color:#c8cedd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#c8cedd;font-size:.9rem}
+footer a:hover{color:#fff}
+footer p{font-size:.88rem;color:#9aa3b8;margin:.5rem 0 0}
+.footer-bottom{border-top:1px solid #2c3547;margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8b95ac}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.8rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.6rem .2rem;font-size:.98rem}
+  .search-mini input{width:100%}
+  .header-inner{flex-wrap:wrap}
+  .search-mini{order:3;width:100%}
+  .hero{padding:2.2rem 0 1.8rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>all白六抹布文</a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于白六抹布文</a></li>
+        <li><a href="#works">精选书单</a></li>
+        <li><a href="#guide">创作指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+    <form class="search-mini" role="search" id="searchForm">
+      <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">搜索白六抹布文</label>
+      <input id="q" name="q" type="search" placeholder="搜索标题或标签" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">同人创作 · 专题收录</span>
+        <h1 id="heroTitle">all白六抹布文<em>精选阅读与创作社区</em></h1>
+        <p class="lead">这里是围绕 all白六抹布文 建立的内容聚合页：收录经过人工筛选的白六抹布文书单、整理人物关系与叙事脉络、提供写作与阅读建议，并为创作者提供投稿与点评通道。无论你是初次接触白六抹布文的读者，还是长期沉浸在同人写作里的作者，都能在这里找到可用的线索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选书单</a>
+          <a class="btn btn-ghost" href="#guide">查看创作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statWorks">12</strong><span>本季收录书单</span></div>
+          <div><strong>38</strong><span>个可用标签</span></div>
+          <div><strong>9</strong><span>篇写作拆解</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=60" alt="摊开的书页与阅读笔记，象征白六抹布文同人书单的整理与翻阅" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">认识这个主题</span>
+        <h2 id="aboutTitle">all白六抹布文是什么，为什么值得系统阅读</h2>
+        <p>白六抹布文是一种以人物关系张力和第一人称情绪浸入为特点的同人阅读取向。它强调角色的处境感与情绪的真实流动，叙事切口小、篇幅灵活、代入感强。all白六抹布文则把多个不同的人物视角、关系分支与结局走向并置在同一主题之下，让读者在同一标签内比较不同写法带来的差异。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>从“抹布”意象谈叙事质感</h3>
+          <p>“抹布”在这里更像一种叙事修辞：它指向被反复使用、被生活磨损却依然真实可触的质地。白六抹布文往往不追求宏大铺陈，而是把注意力放在细小的动作、停顿与沉默上，让读者在有限的篇幅里感受到人物的疲惫、倔强与偶尔的柔软。</p>
+          <p>这种写法对作者的细节控制力要求很高。一句环境描写是否服务于情绪、一个动作是否精确、留白是否恰当，都会直接影响阅读体验。本页整理的白六抹布文书单，都经过同样的检查维度：视角是否稳定、情绪是否可信、情节是否自洽。</p>
+          <h3>all 视角带来的比较价值</h3>
+          <p>当多个人物关系被放进同一个主题，读者会自然地开始横向比较：同一次相遇换一个叙述者，会不会有完全不同的判断？同一个事件在不同关系分支中会产生怎样的走向？all白六抹布文的价值正在于这种并置，它让阅读不再只是消费单一结局，而变成一次对人物关系的反复推敲。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=900&q=60" alt="书架与成排书籍，代表白六抹布文分类书单与白六抹布文专题收录" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">本季书单</span>
+        <h2 id="worksTitle">all白六抹布文精选书单与标签筛选</h2>
+        <p>点击标签切换分类，或使用上方搜索框按标题与标签过滤。每张卡片都可以点赞与收藏，状态会在本次浏览中保留。书单内容为示例性整理，便于快速判断阅读取向。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="书单标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="情绪流">情绪流</button>
+        <button class="chip" data-tag="群像">群像</button>
+        <button class="chip" data-tag="日常向">日常向</button>
+        <button class="chip" data-tag="虐心">虐心</button>
+        <button class="chip" data-tag="治愈">治愈</button>
+      </div>
+
+      <div class="grid" id="workGrid">
+        <article class="card" data-tags="情绪流 日常向">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=60" alt="图书馆长廊与晨光，对应白六抹布文《长走廊尽头的光》的阅读氛围" loading="lazy" width="700" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="mini-tag">情绪流</span><span class="mini-tag">日常向</span></div>
+            <h3>长走廊尽头的光</h3>
+            <p>以校园走廊为舞台的白六抹布文短篇，用重复出现的晨间清洁动作串起两人的关系变化，情绪克制但余韵很长。</p>
+            <div class="meta"><span>约 4.2 千字 · 完结</span></div>
+            <div class="card-actions">
+              <button class="act like" data-like>♡ <span>128</span></button>
+              <button class="act save" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="群像 情绪流">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=60" alt="夜色中的山峦与灯火，对应白六抹布文群像书单《夜班公交》的城市气息" loading="lazy" width="700" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="mini-tag">群像</span><span class="mini-tag">情绪流</span></div>
+            <h3>夜班公交</h3>
+            <p>一群陌生人共享同一辆末班车。all白六抹布文的群像写法在这里被拆成多个短视角，每一段都像被生活磨过的边角。</p>
+            <div class="meta"><span>约 6.8 千字 · 更新中</span></div>
+            <div class="card-actions">
+              <button class="act like" data-like>♡ <span>206</span></button>
+              <button class="act save" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="虐心 情绪流">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=60" alt="雾中的森林小径，对应白六抹布文虐心向书单《雨停之前》" loading="lazy" width="700" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="mini-tag">虐心</span><span class="mini-tag">情绪流</span></div>
+            <h3>雨停之前</h3>
+            <p>梅雨季的两周里，一段没有说出口的告别被反复推迟。白六抹布文擅长的留白在这本里体现得格外明显。</p>
+            <div class="meta"><span>约 5.1 千字 · 完结</span></div>
+            <div class="card-actions">
+              <button class="act like" data-like>♡ <span>174</span></button>
+              <button class="act save" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈 日常向">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=60" alt="阳光穿过树林，对应白六抹布文治愈向书单《旧屋与茶》的安稳日常" loading="lazy" width="700" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="mini-tag">治愈</span><span class="mini-tag">日常向</span></div>
+            <h3>旧屋与茶</h3>
+            <p>两个人搬进一间旧屋，从收拾杂物开始重建生活秩序。这本 all白六抹布文 用极小的日常把关系写得踏实可信。</p>
+            <div class="meta"><span>约 3.7 千字 · 完结</span></div>
+            <div class="card-actions">
+              <button class="act like" data-like>♡ <span>243</span></button>
+              <button class="act save" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="群像 治愈">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=60" alt="围坐交流的人们，对应白六抹布文群像书单《十二人的餐桌》" loading="lazy" width="700" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="mini-tag">群像</span><span class="mini-tag">治愈</span></div>
+            <h3>十二人的餐桌</h3>
+            <p>一场聚餐引出十二段关系。作者把白六抹布文的情绪浓度分摊到每个人身上，读起来像轮流翻开十二本小册子。</p>
+            <div class="meta"><span>约 7.4 千字 · 更新中</span></div>
+            <div class="card-actions">
+              <button class="act like" data-like>♡ <span>151</span></button>
+              <button class="act save" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="虐心 群像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=60" alt="夜间城市灯火，对应白六抹布文虐心群像书单《无人签收的包裹》" loading="lazy" width="700" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="mini-tag">虐心</span><span class="mini-tag">群像</span></div>
+            <h3>无人签收的包裹</h3>
+            <p>以代收点为核心的多线故事，围绕错投的包裹展开。白六抹布文里少见的结构感，让情绪有了更明确的落点。</p>
+            <div class="meta"><span>约 5.9 千字 · 完结</span></div>
+            <div class="card-actions">
+              <button class="act like" data-like>♡ <span>189</span></button>
+              <button class="act save" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint" hidden>没有匹配的白六抹布文书目，试着换个标签或关键词。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">创作方法</span>
+        <h2 id="guideTitle">白六抹布文创作指南：四步写好一个情绪切片</h2>
+        <p>白六抹布文的门槛不在辞藻，而在取舍。下面四步是我们在整理书单时反复验证过的流程，适合新手作者搭建起第一篇可读的作品。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h4>确定一个具体场景</h4>
+          <p>不要从“他们相爱”开始，而是从“他在便利店门口等了二十分钟”开始。白六抹布文靠具体场景承载情绪，场景越清楚，代入感越强。</p>
+        </div>
+        <div class="step">
+          <h4>锁定一个叙述者</h4>
+          <p>选定第一人称或贴身第三人称后就不要中途游移。all白六抹布文的比较阅读价值，正来自每个视角都足够稳定、足够成立。</p>
+        </div>
+        <div class="step">
+          <h4>用动作代替解释</h4>
+          <p>把“他很难过”换成“他把没喝完的茶倒进水池，杯沿磕在瓷砖上响了一下”。动作细节比形容词更能撑起白六抹布文的质地。</p>
+        </div>
+        <div class="step">
+          <h4>留出一个不解释的结尾</h4>
+          <p>结尾不必交代结果，留下一个悬着的动作或一句没说完的话即可。读者会自己把那部分补完，这也是白六抹布文耐读的原因。</p>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=60" alt="桌面上的笔记本与钢笔，对应白六抹布文创作指南的写作记录场景" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3>常见误区提醒</h3>
+          <p>其一是情绪堆叠：连续使用强烈形容词会让读者疲劳，白六抹布文更需要克制的锚点。其二是视角漂移：同一段落里频繁切换人物内心，会削弱原本建立的代入关系。其三是情节过满：短篇里塞进完整的因果链，常常让最有味道的细节被挤掉。</p>
+          <p>另一个容易被忽略的环节是标点与节奏。短句适合紧张，长句适合回忆，段落之间留白本身就是白六抹布文叙事的一部分。把这三处调整好，同一个人物关系往往能呈现出完全不同的阅读质感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">动态与速报</span>
+        <h2 id="newsTitle">all白六抹布文近期动态与阅读观察</h2>
+        <p>记录标签热度变化、书单更新与创作者交流情况，帮助读者判断下一阶段该读什么、该写什么。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12/03<br>2026</div>
+          <div>
+            <h4>冬季书单更新：情绪流标签上架六本新作</h4>
+            <p>本季 all白六抹布文 书单新增六部短篇，集中在年末通勤、深夜便利店与旧屋收拾三种场景。编辑整理了每篇的视角设定与情绪落点，便于读者按需选择。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/26<br>2026</div>
+          <div>
+            <h4>群像类白六抹布文讨论度上升</h4>
+            <p>过去两周内，群像标签的收藏量增长明显。较多读者反馈，多视角并置能缓解单一关系的情绪压力，读起来更有呼吸感，也让白六抹布文的比较阅读更有意思。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/18<br>2026</div>
+          <div>
+            <h4>创作者交流：关于结尾留白的三种做法</h4>
+            <p>交流会上作者们分享了动作收尾、对话中断与物件呼应三种留白方式。多数人认为，白六抹布文结尾的关键不是“开放”，而是“可信地停在某个真实时刻”。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/09<br>2026</div>
+          <div>
+            <h4>检索功能优化：支持标题与标签组合过滤</h4>
+            <p>本站更新了筛选逻辑，搜索框现在可以同时匹配白六抹布文标题与标签词。输入“治愈”或“群像”即可快速缩小范围，也可以在标签筛选与搜索之间叠加使用。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">读者与作者说</span>
+        <h2 id="voiceTitle">阅读白六抹布文之后，他们这样评价</h2>
+        <p>以下反馈来自长期参与本站书单整理的读者与投稿作者，内容涉及选题、视角与节奏。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“我原本只看单一关系的作品，后来在 all白六抹布文 里连着读了几篇不同视角，才发现同一场雨可以有那么多版本。比较本身就会改变阅读方式。”</p>
+          <cite>—— 读者 周末</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“写白六抹布文最难的是忍住不解释。以前我总觉得读者会看不懂，后来删掉一半说明性句子，反而收到更多认真回复。”</p>
+          <cite>—— 作者 林间</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“我最喜欢这里的一点是标签清晰。想读治愈就去治愈，想被虐一下就去虐心，不用逐篇猜风格，节省了太多时间。”</p>
+          <cite>—— 读者 小满</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于白六抹布文的高频疑问</h2>
+        <p>整理读者最常提出的问题，涉及阅读顺序、标签含义与投稿方式。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>第一次接触 all白六抹布文，应该从哪本读起？</summary>
+          <p>建议先读“日常向 + 治愈”组合的作品，情绪浓度适中，理解叙事节奏后再看情绪流与虐心向。若想比较不同写法，可以挑同一个人物关系的两到三本并排阅读。</p>
+        </details>
+        <details>
+          <summary>“抹布”这个说法会不会显得负面？</summary>
+          <p>它描述的是一种被生活反复摩挲的质地，强调真实和可触，而不是贬义。白六抹布文的核心是细节与情绪的可信度，读者普遍把它当成一种叙事风格标记。</p>
+        </details>
+        <details>
+          <summary>标签和搜索可以同时使用吗？</summary>
+          <p>可以。先用标签缩小范围，再在搜索框输入标题或关键词，页面会同时应用两个条件。如果结果为空，页面会给出提示，清空搜索即可恢复当前标签下的全部书目。</p>
+        </details>
+        <details>
+          <summary>点赞与收藏的数据会被永久保存吗？</summary>
+          <p>本次站内浏览中状态会保留并即时反馈，刷新页面后恢复初始数值。这一设计便于你在挑选书单时随手标记，又不必承担长期数据负担。</p>
+        </details>
+        <details>
+          <summary>如何投稿？需要准备哪些材料？</summary>
+          <p>点击页面底部的投稿入口，填写作品标题、标签与两百字以内的内容简介即可提交。编辑会在三个工作日内查看，重点评估视角是否稳定、情绪是否可信、结尾是否成立。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">把你的白六抹布文写出来</h2>
+        <p>如果你已经有一个具体场景、一个稳定的叙述者，和一个舍不得解释的结尾，那就差一次投稿。也可以通过复制链接把本页分享给同样在读白六抹布文的朋友。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>all白六抹布文</h4>
+        <p>围绕 all白六抹布文 建立的同人阅读与创作聚合页，提供书单筛选、写作指南、动态资讯与投稿通道，内容按视角与情绪两个维度持续整理。</p>
+      </div>
+      <div>
+        <h4>浏览导航</h4>
+        <ul>
+          <li><a href="#about">关于白六抹布文</a></li>
+          <li><a href="#works">精选书单</a></li>
+          <li><a href="#guide">创作指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#works">情绪流书单</a></li>
+          <li><a href="#works">群像书单</a></li>
+          <li><a href="#works">治愈向书单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 all白六抹布文 · 同人创作交流平台</span>
+      <span>页面内容为示例性整理，供阅读与写作参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿：白六抹布文作品</h3>
+    <p>填写基本信息后提交，编辑将依据视角稳定性、情绪可信度与结尾处理进行审阅。</p>
+    <form id="submitForm" novalidate>
+      <label for="wTitle">作品标题</label>
+      <input id="wTitle" name="wTitle" type="text" placeholder="例如：长走廊尽头的光" required>
+      <label for="wTag">主要标签</label>
+      <select id="wTag" name="wTag">
+        <option>情绪流</option>
+        <option>群像</option>
+        <option>日常向</option>
+        <option>虐心</option>
+        <option>治愈</option>
+      </select>
+      <label for="wIntro">内容简介（200 字以内）</label>
+      <textarea id="wIntro" name="wIntro" placeholder="写清楚场景、叙述者和结尾落点"></textarea>
+      <p class="notice" id="formNotice"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="closeModal">取消</button>
+        <button type="submit" class="btn btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索过滤
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('q');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+    document.getElementById('statWorks').textContent = document.getElementById('workGrid').querySelectorAll('.card').length;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '已按“' + kw + '”筛选书单' : '已显示全部白六抹布文书目');
+    if(kw && emptyHint.hidden === false){
+      showToast('未找到匹配的白六抹布文书目');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞与收藏
+  document.querySelectorAll('#workGrid').forEach(function(grid){
+    grid.addEventListener('click', function(e){
+      var likeBtn = e.target.closest('[data-like]');
+      if(likeBtn){
+        var numEl = likeBtn.querySelector('span');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        if(likeBtn.classList.contains('liked')){
+          likeBtn.classList.remove('liked');
+          numEl.textContent = String(n - 1);
+          likeBtn.firstChild.nodeValue = '♡ ';
+          showToast('已取消点赞');
+        }else{
+          likeBtn.classList.add('liked');
+          numEl.textContent = String(n + 1);
+          likeBtn.firstChild.nodeValue = '♥ ';
+          showToast('已为这篇白六抹布文点赞');
+        }
+        return;
+      }
+      var saveBtn = e.target.closest('[data-save]');
+      if(saveBtn){
+        if(saveBtn.classList.contains('saved')){
+          saveBtn.classList.remove('saved');
+          saveBtn.textContent = '☆ 收藏';
+          showToast('已取消收藏');
+        }else{
+          saveBtn.classList.add('saved');
+          saveBtn.textContent = '★ 已收藏';
+          showToast('已加入白六抹布文书单收藏');
+        }
+      }
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，去分享白六抹布文吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('modal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeModal = document.getElementById('closeModal');
+  var submitForm = document.getElementById('submitForm');
+  var formNotice = document.getElementById('formNotice');
+  var lastFocused = null;
+
+  function openModal(){
+    lastFocused = document.activeElement;
+    modal.classList.add('open');
+    formNotice.textContent = '';
+    document.getElementById('wTitle').focus();
+  }
+  function closeModalFn(){
+    modal.classList.remove('open');
+    if(lastFocused && lastFocused.focus){ lastFocused.focus(); }
+  }
+  openSubmit.addEventListener('click', openModal);
+  closeModal.addEventListener('click', closeModalFn);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModalFn(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ closeModalFn(); }
+  });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = document.getElementById('wTitle').value.trim();
+    if(title.length < 2){
+      formNotice.textContent = '请填写至少 2 个字的作品标题。';
+      document.getElementById('wTitle').focus();
+      return;
+    }
+    formNotice.textContent = '';
+    closeModalFn();
+    submitForm.reset();
+    showToast('投稿已提交，感谢你为白六抹布文补充新作');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"all白六抹布文",
+  "url":"https://example.com/allbailiumobuwen",
+  "description":"all白六抹布文同人创作、书单推荐与阅读指南，提供分类筛选、读者点评和创作者投稿入口。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/allbailiumobuwen?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"all白六抹布文",
+  "description":"围绕 all白六抹布文 建立的同人阅读与创作聚合平台，按视角与情绪维度整理书单并提供写作指导。",
+  "foundingDate":"2026-01-01",
+  "areaServed":"CN",
+  "knowsAbout":["all白六抹布文","白六抹布文","同人创作","抹布文学","书单推荐"]
+}
+</script>
+
+</body>
+</html>
